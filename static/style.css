@@ -1,0 +1,65 @@
+:root {
+    --ink: #1e2a5a;
+    --paper: #ffffff;
+    --mist: #eef1f8;
+    --marker: #ffe45c;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: "Source Sans 3", Arial, sans-serif;
+}
+
+h1, h2 {
+    font-family: "Bricolage Grotesque", Arial, sans-serif;
+    font-weight: 800;
+}
+
+h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); }
+
+.sheet {
+    background: var(--paper);
+    color: var(--ink);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 12px 12px 0 var(--marker);
+}
+
+.drop-zone {
+    position: relative;
+    padding: 3.5rem 1rem;
+    text-align: center;
+    background: var(--mist);
+    border: 2px dashed var(--ink);
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+/* The real file input is invisible and covers the whole box */
+.drop-zone input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.drop-zone:hover,
+.drop-zone:focus-within,
+.drop-zone.dragging { background: #fff6bf; }
+
+.btn-main,
+.btn-main:hover {
+    background: var(--ink);
+    color: var(--paper);
+    font-weight: 600;
+}
+h4,
+.sheet strong {
+    font-weight: 800;
+}

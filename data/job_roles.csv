@@ -1,0 +1,9 @@
+role,description,skills
+Python Developer,"Develop backend applications and APIs using Python and Flask or Django with SQL databases and Git",Python;Flask;Django;SQL;Git
+Machine Learning Engineer,"Build and test machine learning models in Python using Scikit-learn Pandas NumPy and deep learning",Python;Machine Learning;Scikit-learn;Pandas;NumPy;Deep Learning
+Data Analyst,"Perform data analysis with SQL Excel Power BI and Python to create reports and dashboards",SQL;Excel;Power BI;Python;Data Analysis
+NLP Engineer,"Build natural language processing solutions for text classification using Python machine learning and NLP",Python;NLP;Machine Learning;Deep Learning;Scikit-learn
+Frontend Developer,"Create responsive websites and user interfaces using HTML CSS JavaScript Bootstrap and React",HTML;CSS;JavaScript;Bootstrap;React
+Full Stack Developer,"Develop complete web applications with HTML CSS JavaScript Python Flask and databases",HTML;CSS;JavaScript;Python;Flask;SQL;Git
+Java Developer,"Design and maintain applications using Java with MySQL databases and Git",Java;SQL;MySQL;Git
+DevOps Engineer,"Deploy and monitor applications using Docker AWS Git and Python scripting",Docker;AWS;Git;Python

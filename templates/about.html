@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="{{ url_for('static', filename='style.css') }}" rel="stylesheet">
+</head>
+<body>
+{% include "navbar.html" %}
+<main class="container py-5" style="max-width: 700px;">
+    <div class="sheet">
+        <h2>About this project</h2>
+        <p>This app reads a PDF resume, finds skills and compares the text with sample job descriptions.</p>
+
+        <h4 class="mt-4">How the score works</h4>
+        <p>TF-IDF turns text into numbers, and cosine similarity measures how alike they are. The score is not a hiring prediction.</p>
+
+        <h4 class="mt-4">Your privacy</h4>
+        <p>This app does not keep your resume after analysing it.</p>
+
+        <h4 class="mt-4">Limitations</h4>
+        <p>It uses a small sample dataset and a fixed skill list. Scanned PDFs and some layouts may not be read correctly.</p>
+
+        <a href="/" class="btn btn-primary btn-main">Back to home</a>
+    </div>
+</main>
+</body>
+</html>
